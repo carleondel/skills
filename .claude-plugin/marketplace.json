@@ -1,0 +1,21 @@
+{
+  "name": "carleondel-skills",
+  "owner": { "name": "carleondel" },
+  "metadata": {
+    "description": "My favorite agent skills",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "carleondel-skills",
+      "description": "be-ambitious, be-delusional and git-workflows",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/be-ambitious",
+        "./skills/be-delusional",
+        "./skills/git-workflows"
+      ]
+    }
+  ]
+}
