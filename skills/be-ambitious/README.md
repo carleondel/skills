@@ -34,9 +34,3 @@ workflow.
 /be-ambitious Find out why our checkout page got slower last week.
 ```
 
-## Pairs well with
-
-For frontend work, run it with [impeccable](https://github.com/pbakaus/impeccable)
-and [hallmark](https://github.com/Nutlope/hallmark): deepen the same design task
-(start from the real sources, compare rendered screens, verify behavior)
-without adding features.
